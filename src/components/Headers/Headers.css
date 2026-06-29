@@ -1,0 +1,26 @@
+.nav-container {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 20px;
+}
+
+.nav-heading {
+  font-family: "Roboto", sans-serif;
+  font-size: 25px;
+}
+
+.nav-description {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+}
+
+@media screen and (max-width: 767px) {
+  .nav-heading {
+    font-size: 18px;
+  }
+  .nav-description {
+    font-size: 10px;
+  }
+}

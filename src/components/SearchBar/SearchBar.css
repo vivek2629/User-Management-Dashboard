@@ -1,0 +1,22 @@
+.search-box-container {
+  height: 50px;
+  width: 900px;
+  margin: 15px 20px;
+}
+
+.search-box {
+  height: 100%;
+  width: 100%;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  padding-left: 10px;
+  font-family: "Roboto", sans-serif;
+}
+
+@media screen and (max-width: 768px) {
+  .search-box-container {
+    height: 40px;
+    width: 88%;
+  }
+}

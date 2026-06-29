@@ -1,0 +1,57 @@
+.delete-confiramtion-card {
+  background-color: #ffffff;
+  width: 300px;
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+
+.delete-confiramtion-card h1 {
+  font-family: "Roboto", sans-serif;
+  font-size: 20px;
+  color: #404040;
+}
+
+.delete-confiramtion-card p {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  color: #656565;
+}
+
+.delete-btn-container {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.delete-btn {
+  height: 30px;
+  width: 80px;
+  background-color: #840505;
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  height: 30px;
+  width: 80px;
+  background-color: transparent;
+  color: #000000;
+  font-family: "Roboto", sans-serif;
+  border: #545454 solid 1px;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .delete-confiramtion-card {
+    width: 80%;
+  }
+}

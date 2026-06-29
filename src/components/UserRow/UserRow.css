@@ -1,0 +1,23 @@
+td {
+  border-bottom: 1px solid #ddd;
+  padding: 16px;
+  text-align: left;
+  font-family: "Roboto", sans-serif;
+}
+
+.user-control {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+}
+
+.edit-icon {
+  color: #1a69cf;
+  cursor: pointer;
+}
+
+.delete-icon {
+  color: #393737;
+  cursor: pointer;
+}

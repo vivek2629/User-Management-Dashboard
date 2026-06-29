@@ -1,0 +1,49 @@
+.filter-popup-container {
+  background-color: #ffffff;
+  padding: 15px 20px;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+form h1 {
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+}
+
+.input-container {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.input-container label {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+}
+
+.input-container input {
+  height: 30px;
+  width: 90%;
+  outline: none;
+  border-radius: rgb(162, 162, 162) solid 2px;
+  padding-left: 10px;
+}
+
+.apply-btn {
+  height: 38px;
+  width: 130px;
+  background-color: #4d77af;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+

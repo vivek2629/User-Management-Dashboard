@@ -1,0 +1,112 @@
+form {
+  background-color: rgb(255, 255, 255);
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 10px;
+  margin: 15px 20px;
+  padding: 15px 20px;
+  padding-bottom: 30px;
+}
+
+form h1 {
+  font-family: "Roboto", sans-serif;
+  font-size: 20px;
+}
+
+.name-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.other-details-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input-container label {
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+}
+
+.input-container input {
+  width: 100%;
+  max-width: 100%;
+  border: rgb(163, 163, 163) solid 2px;
+  outline: none;
+  padding-left: 10px;
+  border-radius: 10px;
+}
+
+.form-buttons-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.add-new-user {
+  height: 30px;
+  width: 130px;
+  background-color: #266ac2;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+.cancel-add-user {
+  height: 30px;
+  width: 100px;
+  background-color: transparent;
+  color: #000000;
+  border: #545454 solid 1px;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  form {
+    width: 78%;
+  }
+
+  form h1 {
+    font-size: 18px;
+  }
+
+  .name-container {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .input-container {
+    width: 90%;
+  }
+
+  .input-container label {
+    font-size: 12px;
+  }
+
+  .other-details-container {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .add-new-user {
+    width: 80px;
+  }
+
+  .cancel-add-user {
+    width: 80px;
+  }
+}

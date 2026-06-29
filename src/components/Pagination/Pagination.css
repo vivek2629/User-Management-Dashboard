@@ -1,0 +1,27 @@
+.pagination-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 20px;
+}
+.page-btn {
+  height: 30px;
+  width: 50px;
+  border: none;
+  outline: none;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.active-page {
+  background-color: #4d77af;
+  color: #ffffff;
+  height: 30px;
+  width: 50px;
+  border: none;
+  outline: none;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  border-radius: 5px;
+}
